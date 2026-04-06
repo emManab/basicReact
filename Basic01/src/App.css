@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root {
+    height: 100%;
+    width: 100%;
+}
+
+:root {
+    background-color: black;
+}
+.app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-shrink: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav li {
+    cursor: pointer;
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex: 1;
+    margin: 10vh;
+}
+.hero img {
+    height: auto;
+    max-height: 40vh;
+    width: auto;
+    object-fit: cover;
+}
+.footer{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 150px;
+}
